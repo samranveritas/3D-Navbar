@@ -73,3 +73,52 @@ li:hover a {
 li:last-child::after {
   box-shadow: -120px 120px 20px rgba(0, 0, 0, 0.25);
 }
+
+/* 3D Navbar — Copyright Footer */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #252830;
+}
+
+.navbar-copyright {
+  position: fixed;
+  bottom: 16px;
+  left: 0;
+  width: 100%;
+  padding: 0 12px;
+  box-sizing: border-box;
+  text-align: center;
+  z-index: 100;
+}
+
+.navbar-copyright p {
+  margin: 0;
+  color: #b5b0c1;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+  letter-spacing: 0.2px;
+}
+
+.navbar-copyright a {
+  color: #d3a6ec;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.navbar-copyright a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .navbar-copyright {
+    bottom: 10px;
+  }
+
+  .navbar-copyright p {
+    font-size: 10px;
+  }
+}
